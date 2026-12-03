@@ -33,7 +33,7 @@ A few things I've built along the way:
 
 **[AirMouse](https://github.com/Praveen5512/AirMouse)**
 
-Currently exploring and developing AirMouse, experimenting with ways to turn motion into an intuitive input experience.
+Currently exploring and developing AirMouse, experimenting with ways to turn motion into an intuitive input experience. Rethinking human-computer input to reduce sedentary work culture.
 <img width="518" height="218" alt="tumblr_c6d2c6607bc457b3be4f396196606d7b_738b55ee_540" src="https://github.com/user-attachments/assets/9cf6d394-11e0-457d-91c9-23cc637b7372" />
 
 ---
